@@ -9,4 +9,4 @@ B.Tech CSE student at Quantum University, specializing in cybersecurity. I do CT
 
 ## Writeups
 - [CTF writeups](https://github.com/parth0xu/Writeup)
-- [HackTheBox](https://github.com/parth0xu/htb-writeups) · [TryHackMe](https://github.com/parth0xu/THM-writeups)
+- [TryHackMe writeups](https://github.com/parth0xu/THM-writeups)
